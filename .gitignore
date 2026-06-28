@@ -1,0 +1,10 @@
+.DS_Store
+DerivedData/
+build/
+*.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+*.xcodeproj/project.xcworkspace/xcuserdata/
+TelegramLite/Resources/Secrets.xcconfig
+Vendor/TDLib/td/
+Vendor/TDLib/build/
+Vendor/TDLib/TDLib.xcframework
